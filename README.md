@@ -1,4 +1,4 @@
-# 🏥 MedOps — Hospital Management Dashboard
+#  MedOps — Hospital Management Dashboard
 
 <p align="center">
   <img src="https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
@@ -24,7 +24,7 @@
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -72,9 +72,9 @@
 
 ---
 
-## ✨ Features
+## Features
 
-### 📊 Dashboard Overview
+### Dashboard Overview
 - Live KPI cards: total patients, critical cases, today's appointments, avg wait time
 - Module KPIs: ICU bed availability, pending bills, lab orders today, low-stock drug count
 - 14-day patient flow area chart (admissions vs discharges)
@@ -83,57 +83,57 @@
 - ICU bed color grid, OT today timeline, recent billing panel, pending lab orders
 - Pharmacy low-stock alerts and 9-tile quick-navigate panel
 
-### 🧑‍⚕️ Patient Management
+### Patient Management
 - Searchable, paginated patient registry with MRN, age, department, and status
 - Patient detail panel with full info and admission history
 - Register new patients with department and doctor assignment
 - Discharge workflow: date/time, discharge status (recovered / transferred / against advice / deceased), and notes
 
-### 👨‍⚕️ Doctors
+### Doctors
 - Doctor profiles with specialty, department, and contact info
 - Per-doctor stats: total patients, appointments, avg wait time
 
-### 📅 Appointments
+### Appointments
 - Filter by date range, doctor, and status
 - Create appointments with patient, doctor, date/time, and visit type
 
-### 💰 Billing
+### Billing
 - Auto-generated bill numbers (BILL#####)
 - Line-item entry with subtotal, 5% tax, and discount
 - Payment status: pending / paid / overdue
 - Revenue stats: total, collected, outstanding
 
-### 🔬 Lab
+### Lab
 - Test catalog with 15+ tests
 - Order management with priority levels: routine / urgent / stat
 - Result entry with value, unit, and normal-range flagging
 - Abnormal result highlighting and stats
 
-### 💊 Pharmacy
+### Pharmacy
 - Drug inventory with category, stock quantity, reorder level, and expiry date
 - Low-stock and out-of-stock alerts
 - Stock adjustment: add / subtract / set
 - Prescription management and dispensing (auto-deducts stock)
 
-### 🛏️ ICU
+### ICU
 - 16-bed grid across multiple wards, color-coded by status
 - Assign admitted patients to available beds
 - Track hours in ICU per patient
 - Occupancy rate stats by ward
 
-### 🔪 OT (Operating Theatre)
+### OT (Operating Theatre)
 - 5 OT rooms with schedule management
 - Procedure timeline for today's operations
 - Status workflow: scheduled → in progress → completed / cancelled
 - Duration tracking per procedure
 
-### 📈 Reports
+### Reports
 - Configurable date-range analytics
 - Patient flow, department breakdowns, occupancy trends
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Option 1 — Docker (Recommended)
 
@@ -230,7 +230,7 @@ npm run dev             # http://localhost:5173
 
 ---
 
-## 🐳 Docker Hub Images
+## Docker Hub Images
 
 | Image | Pull |
 |-------|------|
@@ -239,7 +239,7 @@ npm run dev             # http://localhost:5173
 
 ---
 
-## 🔌 API Reference
+## API Reference
 
 ### Auth
 | Method | Endpoint | Description |
@@ -314,7 +314,7 @@ npm run dev             # http://localhost:5173
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 healthcare-dashboard/
@@ -359,7 +359,7 @@ healthcare-dashboard/
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|------------|
@@ -373,9 +373,9 @@ healthcare-dashboard/
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Himaja Arabati**
 - GitHub: [@Himaja989](https://github.com/Himaja989)
 - Docker Hub: [himajaarabati](https://hub.docker.com/u/himajaarabati)
-- Email: hxa24890@ucmo.edu
+- Email: arabatihimaja03@gmail.com
