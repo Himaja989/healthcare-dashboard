@@ -24,24 +24,6 @@
 
 ---
 
-## 📸 Screenshots
-
-> Add screenshots by dragging images into this section on GitHub, or place them in `docs/screenshots/`.
-
-| Overview Dashboard | Patient Management |
-|---|---|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Patients](docs/screenshots/patients.png) |
-
-| Billing | Lab Orders |
-|---|---|
-| ![Billing](docs/screenshots/billing.png) | ![Lab](docs/screenshots/lab.png) |
-
-| ICU Bed Grid | OT Scheduling |
-|---|---|
-| ![ICU](docs/screenshots/icu.png) | ![OT](docs/screenshots/ot.png) |
-
----
-
 ## 🏗️ Architecture
 
 ```
